@@ -3,7 +3,22 @@
 # About Feats
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
-## Restoring a backup
+## Database
+The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this will be `/Users/<your username>/.feats/feats.db`. On Windows the path is: [....]
+
+On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
+
+Feats has no restore function, but you can easily do this manually - if ever necessary...
+
+### Restoring a backup
+An easy way of restoring a backup file is by using the multiplatform & free program [DB Browser for SQLite](https://sqlitebrowser.org)
+* **IMPORTANT:** Make sure you have a valid and complete SQL-file from a previous (last!) backup
+* Open DB Browser for SQLite
+* Click 'Open Database' and navigate to your database directory `./feats` (Attention: this folder is hidden and might be invisible due to the settings on your system)
+* Select the database `feats.db`
+* Delete `rides_table`, `routes_table` and `user_config` (right click > delete > yes)
+* Select from the menu: File > Import > Database from SQL file
+[to be continued]
 
 ## Adding data 
 
