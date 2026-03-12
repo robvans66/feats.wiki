@@ -12,7 +12,7 @@ Feats has no restore function, but you can easily do this manually - if ever nec
 
 ### Restoring a backup
 An easy way of restoring a backup file is by using the multiplatform & free program [DB Browser for SQLite](https://sqlitebrowser.org)
-* **IMPORTANT:** Make sure you have a valid and complete SQL-file from a previous (last!) backup
+* **IMPORTANT:** Make sure you have a valid SQL-file from a previous backup
 * Open DB Browser for SQLite
 * Click 'Open Database' and navigate to your database directory `./feats` (Attention: this folder is hidden and might be invisible due to the settings on your system)
 * Select the database `feats.db`
