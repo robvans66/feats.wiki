@@ -1,2 +1,2 @@
 ![Image logo Feats](https://github.com/robvans66/feats/blob/main/public/icon.png)
-The original image is from [Dan Putra](https://www.canva.com/p/danputra/). I only changed the colors to match those in the app.
+The original image is from [Dan Putra](https://www.canva.com/p/danputra/). Colors are changed to match those in the app.
