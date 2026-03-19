@@ -23,10 +23,10 @@ An easy way of restoring a backup file is by using the multiplatform & free prog
 ## Adding data 
 An important raison d’être of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
-You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like so: `rides_table.csv` or `rides_table.csv`.
+You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like: `rides_table.csv` or `rides_table.csv`.
 
 ### Format of the rides table
-The header of de CSV file for importing data into the rides table has the following format:
+The header of the CSV file for importing data into the rides table has the following format:
 
 `id;date;description;distance;average;grade;bike;reference;link;notes`
 
@@ -79,10 +79,16 @@ A Popup with the following message will appear:
 
 Done!
 
-* Click 'Write Changes' in the menu bar
+* Click 'Write Changes' in the menu bar.  
+
+### Format of the routes table
+The header of the CSV file for importing data into the rides table has the following format:
 
 
-[to be continued] 
+
+### Bonus: adding a lot of sample data to play with
+When you start the application for the first time, it will create a new database and populate it with some sample data, like 20 rides and 20 routes. But Feats is more fun when you have a lot of data, especially the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the 'Release' page and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'
+
 
 ## Feats For Fun
 The name "Feats" is a play on words, as it can refer to both "feats" as in achievements (completing rides and routes), and "fiets" which is the Dutch word for bicycle, pronounced similarly.
