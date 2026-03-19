@@ -20,6 +20,8 @@ An easy way of restoring a backup file is by using the multiplatform & free prog
 * Select from the menu: File > Import > Database from SQL file...
 [to be continued]
 
+[screenshot]
+
 ## Adding data 
 An important raison d’être of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
@@ -85,9 +87,8 @@ Done!
 The header of the CSV file for importing data into the rides table has the following format:
 
 
-
 ### Bonus: adding a lot of sample data to play with
-When you start the application for the first time, it will create a new database and populate it with some sample data, like 20 rides and 20 routes. But Feats is more fun when you have a lot of data, especially the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the 'Release' page and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'
+When you start the application for the first time, it will create a new database and populate it with some sample data, like 20 rides and 20 routes. But Feats is more fun when you have a lot of data, especially the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.
 
 
 ## Feats For Fun
