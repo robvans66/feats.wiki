@@ -23,7 +23,7 @@ An easy way of restoring a backup file is by using the multiplatform & free prog
 ## Adding data 
 An important raison d’être of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
-You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must match the format of the table you want to add the data to **exactly**. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like `rides_table.csv` or `rides_table.csv`.
+You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like so: `rides_table.csv` or `rides_table.csv`.
 
 ### Format of the rides table
 The header of de CSV file for importing data into the rides table has the following format:
@@ -33,12 +33,28 @@ The header of de CSV file for importing data into the rides table has the follow
 The following fields are compulsory and must be filled in:
 * date TEXT yyyy-mm-dd
 * description TEXT
-* distance REAL [d]dd.d
+* distance REAL dd[d].d
 * bike TEXT
 
-This is a (very simple) example of a CSV file for importing existing old rides:
+**IMPORTANT**: Make sure the first column (id) is empty. DB Browser will add them automatically.
 
-[example file]
+Below is a (very simple) example of a CSV file for importing existing rides. It is based on the sample data, generated on first installation of Feats:
+
+```
+id;date;description;distance;average;grade;bike;reference;link;notes
+;2026-01-01;Ride 1;77.6;29.0;6.9;Santos;;;
+;2025-02-04;Ride 2;77.5;25.9;7.6;Rimonta;;;
+;2024-03-07;Ride 3;96.9;28.7;2.6;Santos;;;
+;2023-04-10;Ride 4;30.9;29.5;2.6;Rimonta;;;Nice ride
+;2026-05-13;Ride 5;58.6;23.8;6.2;Santos;https://example.com/ride/5;Link;
+;2025-06-16;Ride 6;59.0;20.2;0.1;Rimonta;;;Nice ride
+;2024-07-19;Ride 7;78.0;21.3;11.9;Santos;https://example.com/ride/7;Link;
+;2023-08-22;Ride 8;99.9;27.6;2.7;Rimonta;;;
+;2026-09-25;Ride 9;60.6;27.0;4.9;Santos;https://example.com/ride/9;Link;
+;2025-10-01;Ride 10;84.6;23.8;7.2;Rimonta;;;
+```
+
+Note that every line starts with a semicolon because the id field must be empty.
 
 ### Importing the rides table
 Importing a CSV file will **add** the data in your file to the existing table with the same name as the CSV file. If the name of your CSV file does not match the name of the table, you have to adjust it in the import dialog box, otherwise a new, separate table will be created (which is usually not what you want...)
@@ -46,9 +62,27 @@ Importing a CSV file will **add** the data in your file to the existing table wi
 * Open DB Browser for SQLite
 * Click 'Open Database' and navigate to your database directory `./feats` (Attention: this folder is hidden and might be invisible due to your system settings)
 * Select the database `feats.db`
-* * Select from the menu: File > Import > Table from CSV file...
+* Select from the menu: File > Import > Table from CSV file...
+* Select the CSV file and click 'Open'
+* The 'Import CSV file' window appears
+* Make sure the 'Table name' corresponds with the Feats table name you want use
+
 
 [screenshot]
+
+
+* Click 'OK'
+
+A Popup with the following message will appear:
+
+'There is already a table named 'rides_table'. Do you want to import the dat into it?'
+
+* Click 'Yes to All'
+
+Done!
+
+* Click 'Write Changes' in the menu bar
+
 
 [to be continued] 
 
