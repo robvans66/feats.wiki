@@ -67,9 +67,7 @@ Importing a CSV file will **add** the data in your file to the existing table wi
 * The 'Import CSV file' window appears
 * Make sure the 'Table name' corresponds with the Feats table name you want use
 
-
-[screenshot]
-
+<img width="900" height="857" alt="screenshot-table-import" src="https://github.com/user-attachments/assets/191c5ebc-506d-41ad-86b6-4bbfa69412ef" />
 
 * Click 'OK'
 
