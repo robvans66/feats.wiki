@@ -4,7 +4,8 @@
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Database
-The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this will be `/Users/<your username>/.feats/feats.db`. On Windows the path is: [....]
+The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this will be `/Users/<your username>/.feats/feats.db`. On Windows the path is: [....].
+Depending on your system settings, the folder `.\feats' could be hidden and invisible.
 
 On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
 
@@ -14,11 +15,22 @@ Feats has no restore function, but you can easily do this manually.
 An easy way of restoring a backup file is by using the multiplatform & free program [DB Browser for SQLite](https://sqlitebrowser.org)
 * **IMPORTANT:** Make sure you have a valid SQL-file from a previous backup
 * Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory `./feats` (Attention: this folder is hidden and might be invisible due to your system settings)
+* Click 'Open Database' and navigate to your database directory `./feats`
 * Select the database `feats.db`
-* Delete `rides_table`, `routes_table` and `user_config` (right click > delete > yes)
+
+<img width="1136" height="618" alt="DB Browser Select Database" src="https://github.com/user-attachments/assets/28fc7d7d-f0d1-4400-896c-097bea0f3431" />
+
+* Delete `rides_table`, `routes_table` and `user_config` (right click: Delete Table > Yes)
 * Select from the menu: File > Import > Database from SQL file...
-[to be continued]
+* In the File Select Dialog, select the SQL backup file you want to restore.
+* The following Dialog Box will appear
+
+<img width="488" height="255" alt="Dialog Box Restore" src="https://github.com/user-attachments/assets/4d2bd73b-1bad-4e0e-b8fa-48353481dae1" />
+
+* Click 'No'
+* Click 'Write Changes' in the menu bar.  
+* Done. Your database is restored.
+
 
 [screenshot]
 
@@ -62,7 +74,7 @@ Note that every line starts with a semicolon because the id field must be empty.
 Importing a CSV file will **add** the data in your file to the existing table with the same name as the CSV file. If the name of your CSV file does not match the name of the table, you have to adjust it in the import dialog box, otherwise a new, separate table will be created (which is usually not what you want...)
 
 * Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory `./feats` (Attention: this folder is hidden and might be invisible due to your system settings)
+* Click 'Open Database' and navigate to your database directory `./feats`
 * Select the database `feats.db`
 * Select from the menu: File > Import > Table from CSV file...
 * Select the CSV file and click 'Open'
@@ -78,17 +90,15 @@ A Popup with the following message will appear:
 'There is already a table named 'rides_table'. Do you want to import the dat into it?'
 
 * Click 'Yes to All'
-
-Done!
-
 * Click 'Write Changes' in the menu bar.  
+* Done!
 
 ### Format of the routes table
 The header of the CSV file for importing data into the rides table has the following format:
 
 
 ### Bonus: adding a lot of sample data to play with
-When you start the application for the first time, it will create a new database and populate it with some sample data, like 20 rides and 20 routes. But Feats is more fun when you have a lot of data, especially the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.
+When you start the application for the first time, it will create a new database and populate it with sample data — about 20 rides and 20 routes. Feats becomes much more interesting once you’ve collected more data, especially on the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.
 
 
 ## Feats For Fun
