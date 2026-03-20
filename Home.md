@@ -104,7 +104,7 @@ Formatting and importing additional routes follows the same rules as importing r
 
 
 ### Bonus: adding a lot of sample data to play with
-When you start the application for the first time, it will create a new database and populate it with sample data — about 20 rides and 20 routes. Feats becomes much more interesting once you’ve collected more data, especially on the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.
+When you start the application for the first time, it will create a new database and populate it with sample data — about 20 rides and 20 routes. Feats becomes much more interesting once you’ve collected more data, especially on the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.)
 
 
 ## Feats For Fun
