@@ -1,10 +1,8 @@
-[work in progress]
-
 # About Feats
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Database
-The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this will be `/Users/<your username>/.feats/feats.db`. On Windows the path is: [....].
+The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this will be `/Users/<your username>/.feats/feats.db`. On Windows the path is: ???.
 Depending on your system settings, the folder `.\feats' could be hidden and invisible.
 
 On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
@@ -31,9 +29,6 @@ An easy way of restoring a backup file is by using the multiplatform & free prog
 * Click 'Write Changes' in the menu bar.  
 * Done. Your database is restored.
 
-
-[screenshot]
-
 ## Adding data 
 An important raison d’être of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
@@ -45,10 +40,10 @@ The header of the CSV file for importing data into the rides table has the follo
 `id;date;description;distance;average;grade;bike;reference;link;notes`
 
 The following fields are compulsory and must be filled in:
-* date TEXT yyyy-mm-dd
-* description TEXT
-* distance REAL dd[d].d
-* bike TEXT
+* date [TEXT: yyyy-mm-dd]
+* description [TEXT]
+* distance [REAL: dd[d].d]
+* bike [TEXT]
 
 **IMPORTANT**: Make sure the first column (id) is empty. DB Browser will add them automatically.
 
@@ -95,6 +90,17 @@ A Popup with the following message will appear:
 
 ### Format of the routes table
 The header of the CSV file for importing data into the rides table has the following format:
+
+`id;description;distance;grade;start;destination;surface;reference;link;notes'
+
+The following fields are compulsory and must be filled in:
+* description [TEXT]
+* distance [REAL: dd[d].d]
+* start [TEXT]
+* destination [TEXT]
+* surface [TEXT]
+
+Formatting and importing additional routes follows the same rules as importing rides.
 
 
 ### Bonus: adding a lot of sample data to play with
