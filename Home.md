@@ -2,8 +2,7 @@
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Database
-The Feats database is stored locally on your computer in an OS-specific hidden User Data Directory. On MacOs this could be `/Users/<your username>/.feats/feats.db`. On Windows the path is: `C:\Users\<username>`.
-Depending on your system settings, the folder `.feats` could be hidden and invisible.
+The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On MacOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
 
 On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
 
@@ -13,7 +12,7 @@ Feats has no restore function, but you can easily do this manually.
 An easy way of restoring a backup file is by using the multiplatform & free program [DB Browser for SQLite](https://sqlitebrowser.org)
 * **IMPORTANT:** Make sure you have a valid SQL-file from a previous backup
 * Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory `.feats`
+* Click 'Open Database' and navigate to your database directory
 * Select the database `feats.db`
 
 <img width="1136" height="618" alt="DB Browser Select Database" src="https://github.com/user-attachments/assets/28fc7d7d-f0d1-4400-896c-097bea0f3431" />
@@ -66,10 +65,10 @@ id;date;description;distance;average;grade;bike;reference;link;notes
 Note that every line starts with a semicolon because the id field must be empty.
 
 ### Importing the rides table
-Importing a CSV file will **add** the data in your file to the existing table with the same name as the CSV file. If the name of your CSV file does not match the name of the table, you have to adjust it in the import dialog box, otherwise a new, separate table will be created (which is usually not what you want...)
+Importing a CSV file will **add** the data in your file to the existing table with the same name as the CSV file. If the name of your CSV file does not match the name of the table, you have to adjust it in the import dialog box, otherwise a new, separate table will be created (which is usually not what you want).
 
 * Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory `.feats`
+* Click 'Open Database' and navigate to your database directory
 * Select the database `feats.db`
 * Select from the menu: File > Import > Table from CSV file...
 * Select the CSV file and click 'Open'
@@ -89,7 +88,7 @@ A Popup with the following message will appear:
 * Done!
 
 ### Format of the routes table
-The header of the CSV file for importing data into the rides table has the following format:
+The header of the CSV file for importing data into the routes table has the following format:
 
 `id;description;distance;grade;start;destination;surface;reference;link;notes'
 
