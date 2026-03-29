@@ -29,9 +29,11 @@ An easy way of restoring a backup file is by using the multiplatform & free prog
 * Done. Your database is restored.
 
 ## Adding data 
-An important raison d’être of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
+An important raison d’être :nerd_face: of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
 You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like: `rides_table.csv` or `rides_table.csv`.
+
+Use a plain text editor like TextEdit (MacOS), Notepad (Windows) or [Sublime Text](https://www.sublimetext.com) (multi platform) to make changes to your CSV file.
 
 ### Format of the rides table
 The header of the CSV file for importing data into the rides table has the following format:
