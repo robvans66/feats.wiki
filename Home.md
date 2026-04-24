@@ -109,6 +109,6 @@ When you start the application for the first time, it will create a new database
 
 
 ## Feats For Fun
-The name "Feats" is a play on words, as it can refer to both "feats" as in achievements (completing rides and routes), and "fiets" which is the Dutch word for bicycle, pronounced similarly.
+The name "Feats" is a play on words, as it can refer to both "feats" as in achievements (completing rides), and "fiets" which is the Dutch word for bicycle, pronounced similarly.
 
 
