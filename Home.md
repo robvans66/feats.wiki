@@ -2,7 +2,7 @@
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Database
-The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On MacOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
+The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On macOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
 
 On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
 
