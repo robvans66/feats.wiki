@@ -1,6 +1,11 @@
 # About Feats
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
+## Installation
+### macOS
+
+### Windows
+
 ## Database
 The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On macOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
 
