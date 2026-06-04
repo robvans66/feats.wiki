@@ -2,9 +2,35 @@
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Installation
+Go to the [Feats Landing Page](https://robvans66.github.io/featsPages/) to install the app or, the more nerdy way, grab it from the [GitHub Releases Page](https://github.com/robvans66/feats/releases).
+
 ### macOS
+The `Feats-x.y.z-arm64.dmg` file is the macOS installer. This release is signed and verified (notarized) by Apple. Simply double click on it and follow the instructions.  
+
+Apple Silicon only — This version requires a Mac with an Apple M-series chip (M1 or later). If your Mac was made before late 2020, it likely has an Intel processor and this download will not run on it.
+
+Not sure which chip you have? Click the menu → About This Mac and look for "Apple M1" (or M2, M3, etc.) under the chip or processor line.
 
 ### Windows
+The `Feats.Setup.x.y.z.exe` is the Windows installer. This release is not code-signed. Windows may display a SmartScreen or antivirus warning when you download or run it.
+
+When you see "Windows protected your PC" (SmartScreen):
+
+* Click **More info** (the small link under the warning message)
+* A Run anyway button will appear — click it
+* The app will launch normally
+
+If Windows blocked the file before you could even run it:
+
+* Find the downloaded file (usually in your Downloads folder)
+* Right-click it and choose **Properties**
+* At the bottom of the General tab, look for a message that says "This file came from another computer…"
+* Check the Unblock checkbox next to it
+* Click **OK**, then run the installer again
+
+Why does this happen?
+
+Windows flags apps that don't have a digital signature (a paid certificate that identifies the publisher). The app isn't necessarily dangerous — it just hasn't been verified by Microsoft's system. You're telling Windows you trust it and want to run it anyway.
 
 ## Database
 The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On macOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
