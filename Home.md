@@ -2,7 +2,7 @@
 This wiki page provides more in-depth information and how-tos about the application. See the Documentation page in the app for a general introduction.
 
 ## Installation
-Go to the [Feats Landing Page](https://robvans66.github.io/featsPages/) to install the app or, the more nerdy way, grab it from the [GitHub Releases Page](https://github.com/robvans66/feats/releases).
+Go to the [Feats Landing Page](https://featsapp.cc) to install the app or, the more nerdy way, grab it from the [GitHub Releases Page](https://github.com/robvans66/feats/releases).
 
 ### macOS
 The `Feats-x.y.z-arm64.dmg` file is the macOS installer. This release is signed and verified (notarized) by Apple. Simply double click on it and follow the instructions.  
