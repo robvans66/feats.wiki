@@ -81,7 +81,7 @@ Note that every line starts with a semicolon because the id field must be empty.
 ### Format of the routes table
 The header of the CSV file for importing data into the routes table has the following format:
 
-`id;description;distance;grade;start;destination;surface;reference;link;notes'
+`id;description;distance;grade;start;destination;surface;reference;link;notes`
 
 The following fields are compulsory and must be filled in:
 * description [TEXT]
