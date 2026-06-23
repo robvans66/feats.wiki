@@ -35,29 +35,10 @@ Windows flags apps that don't have a digital signature (a paid certificate that 
 ## Database
 The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On macOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
 
-On the Settings page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table. 
+On the Manage Data page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table.
 
-Feats has no restore function, but you can easily do this manually.
+If necessary, you can restore a previously created backup using ‘Restore Data’. Feats will check the validity of the selected .sql file before replacing your existing tables. 
 
-### Restoring a backup
-An easy way of restoring a backup file is by using the multiplatform & free program [DB Browser for SQLite](https://sqlitebrowser.org)
-* **IMPORTANT:** Make sure you have a valid SQL-file from a previous backup
-* Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory
-* Select the database `feats.db`
-
-<img width="1136" height="618" alt="DB Browser Select Database" src="https://github.com/user-attachments/assets/28fc7d7d-f0d1-4400-896c-097bea0f3431" />
-
-* Delete `rides_table`, `routes_table` and `user_config` (right click: Delete Table > Yes)
-* Select from the menu: File > Import > Database from SQL file...
-* In the File Select Dialog, select the SQL backup file you want to restore.
-* The following Dialog Box will appear
-
-<img width="488" height="255" alt="Dialog Box Restore" src="https://github.com/user-attachments/assets/4d2bd73b-1bad-4e0e-b8fa-48353481dae1" />
-
-* Click 'No'
-* Click 'Write Changes' in the menu bar.  
-* Done. Your database is restored.
 
 ## Adding data 
 An important raison d’être :nerd_face: of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
