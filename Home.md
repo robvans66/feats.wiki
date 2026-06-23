@@ -37,13 +37,13 @@ The Feats database is stored locally on your computer in an OS-specific User Dat
 
 On the Manage Data page you can make a backup of the Feats database. The backup file includes 3 tables: `rides_table`, `routes_table` and `user_config`. The file name of the backup is `feats-backup-yyyy-mm-dd.sql` and is stored in the folder you have chosen when performing a backup (usually `Dowwnloads`). Note that the backup is currently limited to 10.000 records per table.
 
-If necessary, you can restore a previously created backup using ‘Restore Data’. Feats will check the validity of the selected .sql file before replacing your existing tables. 
+If necessary, you can restore a previously created backup using ‘Restore Data’. Feats will check the validity of the selected backup file before replacing your existing tables. 
 
 
 ## Adding data 
 An important raison d’être :nerd_face: of Feats is to give your almost forgotten, hard-to-access data from the past a new life. Importing old data can be cumbersome and time-consuming — editing and counting field separators requires determination. But once you’ve finished importing your previous achievements, it will be easy to add your new rides one at a time.
 
-You can add existing data to Feats by importing a CSV file into one of the tables. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the `rides_table` and the `routes_table`. It is recommended to use the table name for the CSV file, like: `rides_table.csv` or `rides_table.csv`.
+You can add existing data to Feats by importing a CSV file into one of the tables with the 'Import Data' function on the Manage Data page. The format of the CSV file must **exactly** match the format of the table you want to add the data to. There are two tables: the rides table  and the routes table and therefore the files should be named `rides_table.csv` or `rides_table.csv`.
 
 Use a plain text editor like TextEdit (MacOS), Notepad (Windows) or [Sublime Text](https://www.sublimetext.com) (multi platform) to make changes to your CSV file.
 
@@ -58,7 +58,7 @@ The following fields are compulsory and must be filled in:
 * distance [REAL: dd[d].d]
 * bike [TEXT]
 
-**IMPORTANT**: Make sure the first column (id) is empty. DB Browser will add the id's automatically.
+**IMPORTANT**: Make sure the first column (id) is empty. Feats will add the id's automatically.
 
 Below is a (very simple) example of a CSV file for importing existing rides. It is based on the sample data, generated on first installation of Feats:
 
@@ -78,29 +78,6 @@ id;date;description;distance;average;grade;bike;reference;link;notes
 
 Note that every line starts with a semicolon because the id field must be empty.
 
-### Importing the rides table
-Importing a CSV file will **add** the data in your file to the existing table with the same name as the CSV file. If the name of your CSV file does not match the name of the table, you have to adjust it in the import dialog box, otherwise a new, separate table will be created (which is usually not what you want).
-
-* Open DB Browser for SQLite
-* Click 'Open Database' and navigate to your database directory
-* Select the database `feats.db`
-* Select from the menu: File > Import > Table from CSV file...
-* Select the CSV file and click 'Open'
-* The 'Import CSV file' window appears
-* Make sure the 'Table name' corresponds with the Feats table name you want use
-
-<img width="900" height="857" alt="screenshot-table-import" src="https://github.com/user-attachments/assets/191c5ebc-506d-41ad-86b6-4bbfa69412ef" />
-
-* Click 'OK'
-
-A Popup with the following message will appear:
-
-'There is already a table named 'rides_table'. Do you want to import the dat into it?'
-
-* Click 'Yes to All'
-* Click 'Write Changes' in the menu bar.  
-* Done!
-
 ### Format of the routes table
 The header of the CSV file for importing data into the routes table has the following format:
 
@@ -113,8 +90,13 @@ The following fields are compulsory and must be filled in:
 * destination [TEXT]
 * surface [TEXT]
 
-Formatting and importing additional routes follows the same rules as importing rides.
+**IMPORTANT**: Make sure the first column (id) is empty. Feats will add the id's automatically.
 
+Below is a (very simple) example of a CSV file for importing existing routes. It is based on the sample data, generated on first installation of Feats:
+
+```
+
+```
 
 ### Bonus: adding a lot of sample data to play with
 When you start the application for the first time, it will create a new database and populate it with sample data — about 20 rides and 20 routes. Feats becomes much more interesting once you’ve collected more data, especially on the statistics pages. If you want more data to play with you can download the file '1000_sample_rides.csv' form the `./sample-data` folder of the repository and add them to your database. See the instruction for adding data in this wiki. (Make sure you change 'Table name' in the 'Import CSV file' dialog to 'rides_table' before you hit 'OK'.)
