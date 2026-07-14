@@ -32,6 +32,9 @@ Why does this happen?
 
 Windows flags apps that don't have a digital signature (a paid certificate that identifies the publisher). The app isn't necessarily dangerous — it just hasn't been verified by Microsoft's system. You're telling Windows you trust it and want to run it anyway.
 
+### Linux
+The `Feats-x.y.z.AppImage` is a ready-to-use application for most Linux distros. It needs FUSE (specifically `libfuse2`) to mount and run. Change the permission of the file with `chmod +x ./Feats-x.y.z.AppImage`.  If it fails to launch, running `./Feats-x.y.z.AppImage --appimage-extract-and-run` is the standard workaround that sidesteps the FUSE requirement.
+
 ## Database
 The Feats database is stored locally on your computer in an OS-specific User Data Directory. In the status bar of the app you can find the exact location. On macOS this will likely be `/Users/<your username>/Library/Application Support/Feats/feats.db`. Depending on your system settings, the folder could be hidden and invisible.
 
